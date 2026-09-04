@@ -1,5 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Colores base por defecto de android -->
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores personalizados -->
+    <color name="fondo_splash">#1E1E2C</color>      <!-- Oscuro elegante -->
+    <color name="azul_primario">#2196F3</color>     <!-- Color para los botones principales -->
+    <color name="azul_presionado">#1976D2</color>   <!-- Color para cuando los botones estan presionados -->
+    <color name="gris_fondo_input">#F4F6D9</color>  <!-- Fondo claro para el campo de texto -->
+    <color name="gris_borde_input">#CBD5E1</color>  <!-- Borde tenue -->
+    <color name="texto_principal">#334155</color>   <!-- Color de letra para los titulos -->
 </resources>
