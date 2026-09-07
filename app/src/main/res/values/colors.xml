@@ -1,5 +1,38 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Colores base -->
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- ══ Marca — Mano a Mano ══ -->
+    <color name="mam_primary">#7D1F2A</color>        <!-- Bordó principal -->
+    <color name="mam_primary_dark">#641828</color>   <!-- Bordó presionado -->
+    <color name="mam_primary_mid">#9E3040</color>    <!-- Bordó intermedio -->
+    <color name="mam_primary_light">#F5E8EA</color>  <!-- Fondo rosado suave -->
+
+    <color name="mam_secondary">#9B8B7A</color>       <!-- Topo / taupe -->
+    <color name="mam_secondary_dark">#7A6B5C</color>
+    <color name="mam_secondary_light">#EDE8E3</color>
+
+    <color name="mam_gold">#B8975A</color>
+    <color name="mam_gold_light">#F7F0E1</color>
+
+    <!-- ══ Superficies ══ -->
+    <color name="mam_bg">#FAFAF8</color>       <!-- Fondo general -->
+    <color name="mam_bg_alt">#F5F3F0</color>   <!-- Fondo de inputs -->
+    <color name="mam_surface">#FFFFFF</color>  <!-- Tarjetas / paneles -->
+
+    <!-- ══ Tipografía ══ -->
+    <color name="mam_text">#1C1917</color>
+    <color name="mam_text_muted">#78716C</color>
+    <color name="mam_text_subtle">#A8A29E</color>   <!-- Para los hint -->
+
+    <!-- ══ Bordes ══ -->
+    <color name="mam_border">#E7E5E4</color>
+    <color name="mam_border_strong">#C9C6C3</color>
+
+    <!-- ══ Semánticos ══ -->
+    <color name="mam_success">#166534</color>
+    <color name="mam_danger">#991B1B</color>
+    <color name="mam_info">#1E40AF</color>
 </resources>
