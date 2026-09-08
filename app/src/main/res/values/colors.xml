@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="maroon_primary">#7A1F1F</color>
+    <color name="taupe">#A89C93</color>
+    <color name="background">#F7F6F3</color>
+    <color name="soft_pink">#F2D9D9</color>
+    <color name="soft_mint">#E6F0EA</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_dark">#222222</color>
 </resources>
